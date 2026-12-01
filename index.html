@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>AI for lender reporting and credit monitoring | Lumient</title>
-  <meta name="description" content="Lumient reads your agreements, amendments, and loan tape, tracks every rule and number, and flags what needs attention, with the source behind each one.">
+  <title>Software for managing loan portfolios | Lumient</title>
+  <meta name="description" content="Track changes to loan terms, monitor covenants, and prepare lender reports. Each figure links back to its source.">
   <link rel="canonical" href="https://hellolumient.com/">
   <link rel="describedby" type="text/plain" href="/llms.txt">
   <meta name="theme-color" content="#101b36">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lumient">
-  <meta property="og:title" content="AI for lender reporting and credit monitoring | Lumient">
-  <meta property="og:description" content="Lumient reads your agreements, amendments, and loan tape, tracks every rule and number, and flags what needs attention, with the source behind each one.">
+  <meta property="og:title" content="Software for managing loan portfolios | Lumient">
+  <meta property="og:description" content="Track changes to loan terms, monitor covenants, and prepare lender reports. Each figure links back to its source.">
   <meta property="og:url" content="https://hellolumient.com/">
   <meta property="og:image" content="https://hellolumient.com/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -19,8 +19,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The professional's choice for lender reporting and credit monitoring">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AI for lender reporting and credit monitoring | Lumient">
-  <meta name="twitter:description" content="Lumient reads your agreements, amendments, and loan tape, tracks every rule and number, and flags what needs attention, with the source behind each one.">
+  <meta name="twitter:title" content="Software for managing loan portfolios | Lumient">
+  <meta name="twitter:description" content="Track changes to loan terms, monitor covenants, and prepare lender reports. Each figure links back to its source.">
   <meta name="twitter:image" content="https://hellolumient.com/og-image.png">
   <meta name="twitter:image:alt" content="The professional's choice for lender reporting and credit monitoring">
   <link rel="icon" href="/favicons/favicon.ico" sizes="16x16 32x32 48x48">
@@ -32,7 +32,6 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png">
   <link rel="preload" href="fonts/LibreCaslonDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/SchibstedGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="lumient-film-poster.jpg" as="image" fetchpriority="high">
   <link rel="stylesheet" href="homepage.css">
   <script src="homepage.js" defer></script>
   <script type="application/ld+json">
@@ -81,7 +80,7 @@
         "@id": "https://hellolumient.com/#software",
         "name": "Lumient",
         "url": "https://hellolumient.com/",
-        "description": "Lumient reads your agreements, amendments, and loan tape, tracks every rule and number, and flags what needs attention, with the source behind each one.",
+        "description": "Track changes to loan terms, monitor covenants, and prepare lender reports. Each figure links back to its source.",
         "publisher": {
           "@id": "https://hellolumient.com/#organization"
         }
@@ -103,60 +102,194 @@
       <a class="btn btn-cta nav-demo" href="#contact">Request a demo</a>
     </div>
   </div>
-  <div class="in hero-copy">
-    <h1>The professional's choice <span>for lender reporting and credit monitoring</span></h1>
-    <p>Lumient reads your agreements, amendments, and loan tape, <span>tracks every rule and number, and flags what needs attention, with the source behind each one.</span></p>
-    <a class="btn btn-cta" href="#contact">Request a demo</a>
+  <div class="in hero-content">
+    <div class="hero-copy">
+      <div>
+        <p class="eyebrow">For lending and credit teams</p>
+        <h1>Software for managing loan portfolios</h1>
+      </div>
+      <div>
+        <p class="hero-description">Track changes to loan terms, monitor covenants, and prepare lender reports. Each figure links back to its source.</p>
+        <div class="hero-actions">
+          <a class="btn btn-cta" href="#contact">Request a demo</a>
+          <a class="btn btn-quiet" href="#watch">See the walkthroughs</a>
+        </div>
+      </div>
+    </div>
+    <section class="example" aria-labelledby="example-title">
+      <div class="example-head">
+        <span class="example-label">Lender reporting</span>
+        <span class="sample-label">Sample data</span>
+      </div>
+      <div class="example-body">
+        <h2 id="example-title">Borrowing base certificate</h2>
+        <p class="example-meta">Warehouse A <span aria-hidden="true">·</span> October 2025</p>
+        <p class="example-static">Figures and their sources</p>
+        <p class="example-instruction">Select a number to see where it came from.</p>
+        <div class="example-figures">
+          <div class="figure">
+            <span>Eligible balance</span>
+            <button class="figure-value" type="button" aria-label="Eligible balance: 8,750,000 dollars" aria-pressed="false" aria-controls="evidence-balance" disabled>$8,750,000</button>
+          </div>
+          <div class="figure">
+            <span>Advance rate</span>
+            <button class="figure-value" type="button" aria-label="Advance rate: 80 percent" aria-pressed="true" aria-controls="evidence-rate" disabled>80%</button>
+          </div>
+          <div class="figure">
+            <span>Borrowing base</span>
+            <button class="figure-value figure-value-source" type="button" aria-label="View source for the 7,000,000 dollar borrowing base" aria-pressed="false" aria-controls="evidence-base" disabled><span>$7,000,000</span><span class="figure-source-label">View source</span></button>
+          </div>
+        </div>
+        <div class="evidence" aria-live="polite">
+          <div class="evidence-item" id="evidence-balance">
+            <p class="evidence-type">Loan tape calculation</p>
+            <p>$10,000,000 pledged − $1,000,000 ineligible − $250,000 excess.</p>
+          </div>
+          <div class="evidence-item" id="evidence-rate">
+            <p class="evidence-type">Sample credit agreement · §2.1(b)</p>
+            <p>"80% of Eligible Receivables"</p>
+          </div>
+          <div class="evidence-item" id="evidence-base">
+            <p class="evidence-type">Certificate calculation</p>
+            <p>$8,750,000 eligible balance × 80% advance rate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="example" aria-labelledby="covenant-example-title">
+      <div class="example-head">
+        <span class="example-label">Covenant monitoring</span>
+        <span class="sample-label">Sample data</span>
+      </div>
+      <div class="example-body">
+        <h2 id="covenant-example-title">Cash runway covenant</h2>
+        <p class="example-meta">Sample borrower <span aria-hidden="true">·</span> October 2025</p>
+        <p class="example-static">Figures and their sources</p>
+        <p class="example-instruction">Select a number to see where it came from.</p>
+        <div class="example-figures">
+          <div class="figure">
+            <span>Cash runway</span>
+            <button class="figure-value" type="button" aria-label="Cash runway: 3.24 months" aria-pressed="false" aria-controls="evidence-runway" disabled>3.24 months</button>
+          </div>
+          <div class="figure">
+            <span>Covenant minimum</span>
+            <button class="figure-value" type="button" aria-label="Covenant minimum: 3 months" aria-pressed="true" aria-controls="evidence-minimum" disabled>3.00 months</button>
+          </div>
+          <div class="figure">
+            <span>Above minimum</span>
+            <button class="figure-value figure-value-source" type="button" aria-label="View source for the 8 percent covenant headroom" aria-pressed="false" aria-controls="evidence-headroom" disabled><span>8%</span><span class="figure-source-label">View source</span></button>
+          </div>
+        </div>
+        <div class="evidence" aria-live="polite">
+          <div class="evidence-item" id="evidence-runway">
+            <p class="evidence-type">October financials</p>
+            <p>$324,000 in cash ÷ $100,000 monthly cash burn = 3.24 months.</p>
+          </div>
+          <div class="evidence-item" id="evidence-minimum">
+            <p class="evidence-type">Sample credit agreement</p>
+            <p>The borrower must maintain at least three months of cash runway.</p>
+          </div>
+          <div class="evidence-item" id="evidence-headroom">
+            <p class="evidence-type">Covenant calculation</p>
+            <p>(3.24 months − 3.00 months) ÷ 3.00 months = 8% above minimum.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </div>
-  <video class="in hero-film" data-src="lumient-film.mp4" poster="lumient-film-poster.jpg"
-    controls muted loop playsinline preload="metadata" aria-label="Lumient product film"></video>
 </header>
 <main>
-  <section class="product in" id="product" aria-label="Product">
-    <article class="job-card" id="report">
-      <div class="job-art report-art" role="img" aria-label="Example borrowing base certificate. An 80% advance rate on an eligible balance of $8,750,000 gives a borrowing base of $7,000,000.">
-        <div class="sheet-back"></div><div class="sheet"><div class="sheet-caption">Borrowing base certificate</div><div class="sheet-line"><span>Eligible balance</span><b>$8,750,000</b></div><div class="sheet-line"><span>Advance rate</span><b>80%</b></div><div class="sheet-total"><span>Borrowing base</span><b>$7,000,000</b></div></div>
+  <section class="product in" id="product" aria-labelledby="product-title">
+    <h2 id="product-title">What Lumient does</h2>
+    <div class="jobs">
+      <article class="job-card" id="report">
+        <div class="job-art"><img src="feat-template.jpg" loading="lazy" width="1280" height="800" alt="A sample borrowing base certificate in a funder’s reporting template."></div>
+        <h3>Prepare lender reports</h3>
+        <p>Draft borrowing base certificates, servicing reports, and compliance certificates in each lender's format. Your team reviews and approves them.</p>
+      </article>
+      <article class="job-card" id="monitor">
+        <div class="job-art"><img src="feat-warnings.jpg" loading="lazy" width="1280" height="800" alt="A sample borrower has 2.8 months of runway and a missing compliance certificate."></div>
+        <h3>Monitor your portfolio</h3>
+        <p>See which reports are late and which borrowers are close to breaching a covenant.</p>
+      </article>
+      <article class="job-card" id="trace">
+        <div class="job-art"><img src="feat-amended-clause.jpg" loading="lazy" width="1280" height="800" alt="A sample amendment changes which past-due loans count as eligible."></div>
+        <h3>Check the source</h3>
+        <p>Click a number to see the calculation or clause behind it. See which terms changed in an amendment.</p>
+      </article>
+    </div>
+    <div class="product-action">
+      <a class="btn btn-cta" href="#contact">Request a demo</a>
+    </div>
+  </section>
+  <section class="tour" id="watch" aria-labelledby="tour-title">
+    <div class="in tour-layout">
+      <h2 id="tour-title">See how it works</h2>
+      <div class="tour-workflows">
+        <article class="workflow" aria-labelledby="borrowing-workflow-title">
+          <h3 class="workflow-title" id="borrowing-workflow-title">Prepare a borrowing base certificate</h3>
+          <p class="workflow-caption">Sample data <span aria-hidden="true">·</span> Warehouse A</p>
+          <ol class="workflow-steps" role="list">
+            <li>
+              <h4>Agreement rule</h4>
+              <p>Loans more than 60 days past due are ineligible.</p>
+            </li>
+            <li>
+              <h4>Loan 1042</h4>
+              <p>The loan is 65 days past due, so Lumient excludes its $1,000,000 balance.</p>
+            </li>
+            <li>
+              <h4>Borrowing base certificate</h4>
+              <p>After that exclusion and a separate $250,000 concentration adjustment, $8,750,000 of the $10,000,000 pledged is eligible. Here’s the borrowing base at the 80% advance rate:</p>
+              <dl class="workflow-amounts">
+                <div><dt>Before the exclusion</dt><dd>$7,800,000</dd></div>
+                <div><dt>On the certificate</dt><dd>$7,000,000</dd></div>
+              </dl>
+            </li>
+          </ol>
+        </article>
+        <article class="workflow" aria-labelledby="covenant-workflow-title">
+          <h3 class="workflow-title" id="covenant-workflow-title">Monitor a cash runway covenant</h3>
+          <p class="workflow-caption">Sample data <span aria-hidden="true">·</span> Sample borrower</p>
+          <ol class="workflow-steps" role="list">
+            <li>
+              <h4>Agreement rule</h4>
+              <p>The borrower must maintain at least three months of cash runway.</p>
+            </li>
+            <li>
+              <h4>October financials</h4>
+              <p>The borrower has $324,000 in cash and burns $100,000 a month. That leaves 3.24 months of runway.</p>
+            </li>
+            <li>
+              <h4>Covenant check</h4>
+              <p>Runway fell from 3.60 months in September to 3.24 in October. The borrower still meets the covenant, and Lumient flags the narrower cushion for review.</p>
+              <dl class="workflow-amounts">
+                <div><dt>September cushion</dt><dd>20% above minimum</dd></div>
+                <div><dt>October cushion</dt><dd>8% above minimum</dd></div>
+              </dl>
+            </li>
+          </ol>
+        </article>
       </div>
-      <div class="job-copy"><h2>Report to your funders</h2>
-      <p>Borrowing base certificates, servicing reports and compliance certificates, drafted in each lender's own format. Every number links back to its source, and your team reviews and approves each one.</p></div>
-    </article>
-    <article class="job-card" id="monitor">
-      <div class="job-art monitor-art" role="img" aria-label="Example borrower cash runway declines from May to October, ending 8% above its covenant minimum.">
-        <div class="chart-sheet"><div class="sheet-caption">Borrower cash runway</div>
-        <div class="spark">
-          <svg viewBox="0 0 286 90" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M0 26H286 M0 46H286" fill="none" stroke="#d7dce0"/>
-            <path d="M0 21L57 28 114 25 171 41 228 46 281 58V68H0Z" fill="#eaf8d1"/>
-            <path d="M0 21L57 28 114 25 171 41 228 46 281 58" fill="none" stroke="var(--navy)" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
-            <path d="M0 68H286" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/>
-            <path d="M281 22V58" fill="none" stroke="var(--muted)" vector-effect="non-scaling-stroke"/>
-            <circle cx="281" cy="58" r="4" fill="var(--cta)" stroke="var(--navy)" stroke-width="2" vector-effect="non-scaling-stroke"/>
-          </svg>
-          <span class="runway-margin">8% above minimum</span>
-          <span class="runway-minimum">Covenant minimum</span>
+      <div class="tour-footer">
+        <div class="tour-action">
+          <p>We can walk through one of your reports or covenant checks.</p>
+          <a class="btn btn-cta" href="#contact">Request a demo</a>
         </div>
-        <div class="chart-axis"><span>May</span><span>Oct</span></div></div>
+        <details class="tour-video">
+          <summary>Watch the full product tour</summary>
+          <video class="hero-film" src="lumient-film.mp4" poster="lumient-film-poster.jpg"
+            controls playsinline preload="none" aria-label="Lumient product tour"></video>
+        </details>
       </div>
-      <div class="job-copy"><h2>Monitor your borrowers</h2>
-      <p>Keep track of every loan in your portfolio with less spreadsheet work. Know who is close to a covenant breach and which reports are late.</p></div>
-    </article>
-    <article class="job-card" id="trace">
-      <div class="job-art trace-art" role="img" aria-label="Example advance rate of 80%, traced to section 2.1(b) of the sample agreement: 80% of Eligible Receivables.">
-        <div class="source-sheet">
-          <div class="rate"><span class="sheet-caption">Advance rate</span><b>80%</b></div>
-          <div class="source-clause"><strong>Sample agreement §2.1(b)</strong><span>80% of Eligible Receivables</span></div>
-        </div>
-      </div>
-      <div class="job-copy"><h2>Click any number</h2>
-      <p>Every term traced to its exact clause, and every calculation explained, step by step.</p></div>
-    </article>
+    </div>
   </section>
 </main>
 <section class="sec" id="team">
   <div class="in founders">
     <h2>Founders</h2>
     <div class="people">
-      <p><img class="face" loading="lazy" src="jessie.jpg" alt="Jessie Zeng" width="96" height="96"><b>Jessie Zeng</b>Co-founder and CEO. Wellesley and MIT. Algorithmic FX trader at Citi. Previously founded Choosy.<br><a href="mailto:jessie@hellolumient.com">jessie@hellolumient.com</a></p>
+      <p><img class="face" loading="lazy" src="jessie.jpg" alt="Jessie Zeng" width="96" height="96"><b>Jessie Zeng</b>Co-founder and CEO. Former algo FX trader at Citi. Co-founded Choosy. Wellesley and MIT.<br><a href="mailto:jessie@hellolumient.com">jessie@hellolumient.com</a></p>
       <p><img class="face" loading="lazy" src="vincent.jpg" alt="Vincent Hu" width="96" height="96"><b>Vincent Hu, CFA</b>Co-founder and CTO. Yale. Founding engineer on Bloomberg&rsquo;s private equity product. Built recommendations AI at Amazon.<br><a href="mailto:vincent@hellolumient.com">vincent@hellolumient.com</a></p>
     </div>
     <div class="creds"><span class="lbl">The team comes from</span><div class="logos"><img class="lc" src="logos/citi.svg" alt="Citi" loading="lazy" width="56" height="33"><img class="ld" src="logos/citi-white.svg" alt="" aria-hidden="true" loading="lazy" width="56" height="33"><img class="lc" src="logos/bloomberg.svg" alt="Bloomberg" loading="lazy" width="88583" height="17907"><img class="ld" src="logos/bloomberg-white.svg" alt="" aria-hidden="true" loading="lazy" width="88583" height="17907"><img class="lc" src="logos/amazon.svg" alt="Amazon" loading="lazy" width="603" height="182"><img class="ld" src="logos/amazon-white.svg" alt="" aria-hidden="true" loading="lazy" width="603" height="182"><img class="lc" src="logos/applovin.svg" alt="AppLovin" loading="lazy" width="1263" height="240"><img class="ld" src="logos/applovin-white.svg" alt="" aria-hidden="true" loading="lazy" width="1263" height="240"><img class="lc" src="logos/mit.svg" alt="MIT" loading="lazy" width="449" height="252"><img class="ld" src="logos/mit-white.svg" alt="" aria-hidden="true" loading="lazy" width="449" height="252"><img class="lc" src="logos/hbs.svg" alt="Harvard Business School" loading="lazy" width="185" height="80"><img class="ld" src="logos/hbs-white.svg" alt="" aria-hidden="true" loading="lazy" width="185" height="80"><img class="lc" src="logos/yale.svg" alt="Yale" loading="lazy" width="10000" height="4321"><img class="ld" src="logos/yale-white.svg" alt="" aria-hidden="true" loading="lazy" width="10000" height="4321"><img class="lc" src="logos/wellesley.png" alt="Wellesley College" loading="lazy" width="1239" height="139"><img class="ld" src="logos/wellesley-white.png" alt="" aria-hidden="true" loading="lazy" width="1239" height="139"></div></div>
@@ -166,8 +299,8 @@
 <footer class="closer" id="contact">
   <div class="in">
     <div class="contact-intro">
-      <h2>Talk to us about your portfolio.</h2>
-      <p>We work with a small number of lenders at a time.</p>
+      <h2>Let's talk about your portfolio</h2>
+      <p>Tell us what you're working on and we'll walk you through an example.</p>
     </div>
     <form class="demo-form" id="demo-form" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value="3d128e38-8191-4d50-bae7-05f7e5691275">
@@ -176,11 +309,9 @@
       <input type="hidden" name="cc" value="jessie@hellolumient.com">
       <input type="hidden" name="redirect" value="https://hellolumient.com/?sent=1#contact">
       <input type="checkbox" name="botcheck" hidden aria-label="Leave blank" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="ff"><label for="df-first">First name</label><input id="df-first" name="First Name" required autocomplete="given-name"></div>
-      <div class="ff"><label for="df-last">Last name</label><input id="df-last" name="Last Name" required autocomplete="family-name"></div>
+      <div class="ff"><label for="df-name">Full name</label><input id="df-name" name="Full Name" required autocomplete="name"></div>
       <div class="ff"><label for="df-email">Work email</label><input id="df-email" type="email" name="Email" required autocomplete="email"></div>
-      <div class="ff"><label for="df-company">Company</label><input id="df-company" name="Company" required autocomplete="organization"></div>
-      <div class="ff full"><label for="df-source">How did you hear about us?</label><select id="df-source" name="Heard About Us"><option value="">Choose one</option><option>Conference or event</option><option>Referral or introduction</option><option>LinkedIn</option><option>Search</option><option>Other</option></select></div>
+      <div class="ff full"><label for="df-company">Company</label><input id="df-company" name="Company" required autocomplete="organization"></div>
       <div class="ff full"><label for="df-msg">What would you like to see?</label><textarea id="df-msg" name="Message" rows="3"></textarea></div>
       <div class="full"><button class="btn btn-cta" type="submit">Request a demo</button></div>
       <p class="full sent" id="df-sent" hidden>Thanks. We&rsquo;ll be in touch within one business day.</p>

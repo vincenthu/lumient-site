@@ -25,34 +25,23 @@ navBar.addEventListener("focusout", event => {
 });
 matchMedia("(max-width: 680px)").addEventListener("change", () => setMenu(false));
 
-const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-const film = document.querySelector(".hero-film");
-let filmInView = false;
-let filmPausedByUser = false;
-film.addEventListener("pause", () => {
-  if (filmInView && !reduced.matches && film.paused) filmPausedByUser = true;
-});
-film.addEventListener("play", () => { filmPausedByUser = false; });
+for (const example of document.querySelectorAll(".example")) {
+  const figures = example.querySelectorAll(".figure-value");
 
-function updateFilm() {
-  const bounds = film.getBoundingClientRect();
-  const visible = !document.hidden && bounds.bottom > 0 && bounds.top < window.innerHeight;
-  if (visible === filmInView) return;
-  filmInView = visible;
-  if (!visible) {
-    film.pause();
-    return;
+  function showEvidence(selected) {
+    for (const figure of figures) {
+      const active = figure === selected;
+      figure.setAttribute("aria-pressed", String(active));
+      document.getElementById(figure.getAttribute("aria-controls")).hidden = !active;
+    }
   }
-  if (!film.hasAttribute("src")) film.src = film.dataset.src;
-  if (!reduced.matches && !filmPausedByUser) film.play().catch(() => {});
+
+  showEvidence(example.querySelector('.figure-value[aria-pressed="true"]'));
+  for (const figure of figures) {
+    figure.disabled = false;
+    figure.addEventListener("click", () => showEvidence(figure));
+  }
 }
-new IntersectionObserver(updateFilm).observe(film);
-reduced.addEventListener("change", () => {
-  filmInView = false;
-  if (reduced.matches && film.hasAttribute("src")) film.load();
-  updateFilm();
-});
-document.addEventListener("visibilitychange", updateFilm);
 
 if (new URLSearchParams(location.search).get("sent") === "1") {
   document.getElementById("df-sent").hidden = false;

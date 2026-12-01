@@ -1,12 +1,13 @@
 # Lumient
 
-> AI for lender reporting and credit monitoring
+> Software for managing loan portfolios. Track changes to loan terms, monitor covenants, and prepare lender reports. Each figure links back to its source.
 
 ## Product
 
-- [Report to your funders](https://hellolumient.com/#report): Borrowing base certificates, servicing reports and compliance certificates, drafted in each lender's own format. Every number links back to its source, and your team reviews and approves each one.
-- [Monitor your borrowers](https://hellolumient.com/#monitor): Keep track of every loan in your portfolio with less spreadsheet work. Know who is close to a covenant breach and which reports are late.
-- [Click any number](https://hellolumient.com/#trace): Every term traced to its exact clause, and every calculation explained, step by step.
+- [Prepare lender reports](https://hellolumient.com/#report): Draft borrowing base certificates, servicing reports, and compliance certificates in each lender's format. Your team reviews and approves them.
+- [Monitor your portfolio](https://hellolumient.com/#monitor): See which reports are late and which borrowers are close to breaching a covenant.
+- [Check the source](https://hellolumient.com/#trace): Click a number to see the calculation or clause behind it. See which terms changed in an amendment.
+- [Walkthroughs](https://hellolumient.com/#watch): See how a past-due loan changes a borrowing base certificate and how a narrower cash runway cushion gets flagged for review.
 
 ## Founders
 
@@ -14,4 +15,4 @@
 
 ## Request a demo
 
-- [Request a demo](https://hellolumient.com/#contact): Talk to us about your portfolio.
+- [Request a demo](https://hellolumient.com/#contact): Tell us what you're working on and we'll walk you through an example.
