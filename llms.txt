@@ -1,6 +1,6 @@
 # Lumient
 
-> Software for managing loan portfolios. Track changes to loan terms, monitor covenants, and prepare lender reports. Each figure links back to its source.
+> Software for managing loan portfolios. Lumient connects to internal loan data, checks it against your agreements, and prepares reports in the formats your team already uses.
 
 ## Product
 
@@ -8,6 +8,13 @@
 - [Monitor your portfolio](https://hellolumient.com/#monitor): See which reports are late and which borrowers are close to breaching a covenant.
 - [Check the source](https://hellolumient.com/#trace): Click a number to see the calculation or clause behind it. See which terms changed in an amendment.
 - [Walkthroughs](https://hellolumient.com/#watch): See how a past-due loan changes a borrowing base certificate and how a narrower cash runway cushion gets flagged for review.
+- [End-to-end lender reporting](https://hellolumient.com/#lender-demo): Follow internal data through facility checks, exception review, and report sign-off.
+
+## Who it's for
+
+- [Direct lenders and private credit](https://hellolumient.com/#direct-lenders): Track loan terms, borrower financials, and covenant checks as the portfolio changes.
+- [Banks and credit unions](https://hellolumient.com/#banks): Organize commercial loan files, watch post-close requirements, and update dashboards.
+- [Nonbank lenders and originators](https://hellolumient.com/#originators): Check loan-tape eligibility and prepare reports for warehouse funders.
 
 ## Founders
 
